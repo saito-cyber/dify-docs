@@ -37,7 +37,7 @@
                                             "en/getting-started/install-self-hosted/readme",
                                             "en/getting-started/install-self-hosted/docker-compose",
                                             "en/getting-started/install-self-hosted/local-source-code",
-                                            "en/getting-started/install-self-hosted/aa-panel",
+                                            "en/getting-started/install-self-hosted/bt-panel",
                                             "en/getting-started/install-self-hosted/start-the-frontend-docker-container",
                                             "en/getting-started/install-self-hosted/environments",
                                             "en/getting-started/install-self-hosted/faqs"
@@ -129,9 +129,8 @@
                                                 "pages": [
                                                     "en/guides/workflow/debug-and-preview/preview-and-run",
                                                     "en/guides/workflow/debug-and-preview/step-run",
-                                                    "en/guides/workflow/debug-and-preview/log",
-                                                    "en/guides/workflow/debug-and-preview/checklist",
-                                                    "en/guides/workflow/debug-and-preview/history"
+                                                    "en/guides/workflow/debug-and-preview/history-and-logs",
+                                                    "en/guides/workflow/debug-and-preview/variable-inspect"
                                                 ]
                                             },
                                             "en/guides/workflow/publish",
@@ -187,6 +186,7 @@
                                                     "en/guides/application-publishing/launch-your-webapp-quickly/conversation-application"
                                                 ]
                                             },
+                                            "en/guides/application-publishing/publish-mcp",
                                             "en/guides/application-publishing/embedding-in-websites",
                                             "en/guides/application-publishing/developing-with-apis",
                                             "en/guides/application-publishing/based-on-frontend-templates"
@@ -208,6 +208,8 @@
                                                 "group": "Integrate External Ops Tools",
                                                 "pages": [
                                                     "en/guides/monitoring/integrate-external-ops-tools/README",
+                                                    "en/guides/monitoring/integrate-external-ops-tools/integrate-arize",
+                                                    "en/guides/monitoring/integrate-external-ops-tools/integrate-phoenix",
                                                     "en/guides/monitoring/integrate-external-ops-tools/integrate-langsmith",
                                                     "en/guides/monitoring/integrate-external-ops-tools/integrate-langfuse",
                                                     "en/guides/monitoring/integrate-external-ops-tools/integrate-opik",
@@ -217,25 +219,10 @@
                                         ]
                                     },
                                     {
-                                        "group": "Extensions",
+                                        "group": "Tools",
                                         "pages": [
-                                            {
-                                                "group": "API-Based Extension",
-                                                "pages": [
-                                                    "en/guides/extension/api-based-extension/README",
-                                                    "en/guides/extension/api-based-extension/external-data-tool",
-                                                    "en/guides/extension/api-based-extension/cloudflare-workers",
-                                                    "en/guides/extension/api-based-extension/moderation"
-                                                ]
-                                            },
-                                            {
-                                                "group": "Code-Based Extension",
-                                                "pages": [
-                                                    "en/guides/extension/code-based-extension/README",
-                                                    "en/guides/extension/code-based-extension/external-data-tool",
-                                                    "en/guides/extension/code-based-extension/moderation"
-                                                ]
-                                            }
+                                            "en/guides/tools/types-of-tools",
+                                            "en/guides/tools/mcp"
                                         ]
                                     },
                                     {
@@ -265,7 +252,8 @@
                                     {
                                         "group": "Basic",
                                         "pages": [
-                                            "en/workshop/basic/build-ai-image-generation-app"
+                                            "en/workshop/basic/build-ai-image-generation-app",
+                                            "en/workshop/basic/the-right-way-of-markdown"
                                         ]
                                     },
                                     {
@@ -425,7 +413,9 @@
                                             "en/learn-more/use-cases/how-to-connect-aws-bedrock",
                                             "en/learn-more/use-cases/dify-schedule",
                                             "en/learn-more/use-cases/building-an-ai-thesis-slack-bot",
-                                            "en/learn-more/use-cases/build-ai-sales-avatar"
+                                            "en/learn-more/use-cases/build-ai-sales-avatar",
+                                            "en/learn-more/use-cases/connect-dify-to-various-im-platforms-by-using-langbot",
+                                            "en/learn-more/use-cases/ai-bot-rongcloud-dify-integration-guide"
                                         ]
                                     },
                                     {
@@ -441,7 +431,8 @@
                                                     "en/learn-more/extended-reading/retrieval-augment/retrieval"
                                                 ]
                                             },
-                                            "en/learn-more/extended-reading/how-to-use-json-schema-in-dify"
+                                            "en/learn-more/extended-reading/how-to-use-json-schema-in-dify",
+                                            "en/learn-more/extended-reading/dify-docs-mcp"
                                         ]
                                     },
                                     {
@@ -607,11 +598,22 @@
                     {
                         "tab": "API Access",
                         "groups": [
-                            {"group": "Chat and Agent","openapi": "en/openapi_chat.json"},
-                            {"group": "Chatflow","openapi": "en/openapi_chatflow.json"},
-                            {"group": "Workflow","openapi": "en/openapi_workflow.json"},
-                            {"group": "Text Completion","openapi": "en/openapi_completion.json"}
-
+                            {
+                                "group": "Chat and Agent",
+                                "openapi": "en/openapi_chat.json"
+                            },
+                            {
+                                "group": "Chatflow",
+                                "openapi": "en/openapi_chatflow.json"
+                            },
+                            {
+                                "group": "Workflow",
+                                "openapi": "en/openapi_workflow.json"
+                            },
+                            {
+                                "group": "Text Completion",
+                                "openapi": "en/openapi_completion.json"
+                            }
                         ]
                     },
                     {
@@ -743,9 +745,8 @@
                                                 "pages": [
                                                     "zh-hans/guides/workflow/debug-and-preview/preview-and-run",
                                                     "zh-hans/guides/workflow/debug-and-preview/step-run",
-                                                    "zh-hans/guides/workflow/debug-and-preview/log",
-                                                    "zh-hans/guides/workflow/debug-and-preview/checklist",
-                                                    "zh-hans/guides/workflow/debug-and-preview/history"
+                                                    "zh-hans/guides/workflow/debug-and-preview/history-and-logs",
+                                                    "zh-hans/guides/workflow/debug-and-preview/variable-inspect"
                                                 ]
                                             },
                                             "zh-hans/guides/workflow/publish",
@@ -793,6 +794,7 @@
                                         "group": "工具",
                                         "pages": [
                                             "zh-hans/guides/tools/readme",
+                                            "zh-hans/guides/tools/mcp",
                                             "zh-hans/guides/tools/quick-tool-integration",
                                             "zh-hans/guides/tools/advanced-tool-integration",
                                             {
@@ -825,6 +827,7 @@
                                                     "zh-hans/guides/application-publishing/launch-your-webapp-quickly/conversation-application"
                                                 ]
                                             },
+                                            "zh-hans/guides/application-publishing/publish-mcp",
                                             "zh-hans/guides/application-publishing/embedding-in-websites",
                                             "zh-hans/guides/application-publishing/developing-with-apis",
                                             "zh-hans/guides/application-publishing/based-on-frontend-templates"
@@ -845,6 +848,8 @@
                                                 "group": "集成外部与 Ops 工具",
                                                 "pages": [
                                                     "zh-hans/guides/monitoring/integrate-external-ops-tools/readme",
+                                                    "zh-hans/guides/monitoring/integrate-external-ops-tools/integrate-arize",
+                                                    "zh-hans/guides/monitoring/integrate-external-ops-tools/integrate-phoenix",
                                                     "zh-hans/guides/monitoring/integrate-external-ops-tools/integrate-langfuse",
                                                     "zh-hans/guides/monitoring/integrate-external-ops-tools/integrate-langsmith",
                                                     "zh-hans/guides/monitoring/integrate-external-ops-tools/integrate-opik",
@@ -905,7 +910,8 @@
                                         "group": "初级",
                                         "pages": [
                                             "zh-hans/workshop/basic/build-ai-image-generation-app",
-                                            "zh-hans/workshop/basic/travel-assistant"
+                                            "zh-hans/workshop/basic/travel-assistant",
+                                            "zh-hans/workshop/basic/the-right-way-of-markdown"
                                         ]
                                     },
                                     {
@@ -1071,7 +1077,8 @@
                                             "zh-hans/learn-more/use-cases/how-to-connect-aws-bedrock",
                                             "zh-hans/learn-more/use-cases/dify-schedule",
                                             "zh-hans/learn-more/use-cases/dify-model-arena",
-                                            "zh-hans/learn-more/use-cases/build-ai-sales-avatar"
+                                            "zh-hans/learn-more/use-cases/build-ai-sales-avatar",
+                                            "zh-hans/learn-more/use-cases/ai-bot-rongcloud-dify-integration-guide"
                                         ]
                                     },
                                     {
@@ -1089,7 +1096,8 @@
                                                 ]
                                             },
                                             "zh-hans/learn-more/extended-reading/prompt-engineering",
-                                            "zh-hans/learn-more/extended-reading/how-to-use-json-schema-in-dify"
+                                            "zh-hans/learn-more/extended-reading/how-to-use-json-schema-in-dify",
+                                            "zh-hans/learn-more/extended-reading/dify-docs-mcp"
                                         ]
                                     },
                                     {
@@ -1253,14 +1261,24 @@
                         ]
                     },
                     {
-                        "tab": "API 文档",
+                        "tab": "访问 API",
                         "groups": [
-                            {"group": "Chatbot 和 Agent","openapi":"zh-hans/openapi_chat.json"
+                            {
+                                "group": "Chatbot 和 Agent",
+                                "openapi": "zh-hans/openapi_chat.json"
                             },
-                            {"group": "Chatflow","openapi": "zh-hans/openapi_chatflow.json"
+                            {
+                                "group": "Chatflow",
+                                "openapi": "zh-hans/openapi_chatflow.json"
                             },
-                            {"group": "工作流","openapi": "zh-hans/openapi_workflow.json"},
-                            {"group": "文本生成","openapi": "zh-hans/openapi_completion.json"}
+                            {
+                                "group": "工作流",
+                                "openapi": "zh-hans/openapi_workflow.json"
+                            },
+                            {
+                                "group": "文本生成",
+                                "openapi": "zh-hans/openapi_completion.json"
+                            }
                         ]
                     },
                     {
@@ -1312,7 +1330,7 @@
                                 "group": "マニュアル",
                                 "pages": [
                                     {
-                                        "group": "モデル",
+                                        "group": "モデルの設定",
                                         "pages": [
                                             "ja-jp/guides/model-configuration/README",
                                             "ja-jp/guides/model-configuration/new-provider",
@@ -1389,10 +1407,10 @@
                                             {
                                                 "group": "プレビューとデバッグ",
                                                 "pages": [
+                                                    "ja-jp/guides/workflow/debug-and-preview/preview-and-run",
                                                     "ja-jp/guides/workflow/debug-and-preview/step-run",
-                                                    "ja-jp/guides/workflow/debug-and-preview/log",
-                                                    "ja-jp/guides/workflow/debug-and-preview/checklist",
-                                                    "ja-jp/guides/workflow/debug-and-preview/history"
+                                                    "ja-jp/guides/workflow/debug-and-preview/history-and-logs",
+                                                    "ja-jp/guides/workflow/debug-and-preview/variable-inspect"
                                                 ]
                                             },
                                             "ja-jp/guides/workflow/publish",
@@ -1447,6 +1465,7 @@
                                                     "ja-jp/guides/application-publishing/launch-your-webapp-quickly/conversation-application"
                                                 ]
                                             },
+                                            "ja-jp/guides/application-publishing/publish-mcp",
                                             "ja-jp/guides/application-publishing/embedding-in-websites",
                                             "ja-jp/guides/application-publishing/developing-with-apis",
                                             "ja-jp/guides/application-publishing/based-on-frontend-templates"
@@ -1466,6 +1485,8 @@
                                             {
                                                 "group": "外部Opsツール統合",
                                                 "pages": [
+                                                    "ja-jp/guides/monitoring/integrate-external-ops-tools/integrate-arize",
+                                                    "ja-jp/guides/monitoring/integrate-external-ops-tools/integrate-phoenix",
                                                     "ja-jp/guides/monitoring/integrate-external-ops-tools/integrate-langfuse",
                                                     "ja-jp/guides/monitoring/integrate-external-ops-tools/integrate-langsmith",
                                                     "ja-jp/guides/monitoring/integrate-external-ops-tools/integrate-opik",
@@ -1496,6 +1517,13 @@
                                         ]
                                     },
                                     {
+                                        "group": "ツール",
+                                        "pages": [
+                                            "ja-jp/guides/tools/types-of-tools",
+                                            "ja-jp/guides/tools/mcp"
+                                        ]
+                                    },
+                                    {
                                         "group": "コラボレーション",
                                         "pages": [
                                             "ja-jp/guides/workspace/readme",
@@ -1523,7 +1551,8 @@
                                         "pages": [
                                             "ja-jp/workshop/basic/README",
                                             "ja-jp/workshop/basic/build-ai-image-generation-app",
-                                            "ja-jp/workshop/basic/travel-assistant"
+                                            "ja-jp/workshop/basic/travel-assistant",
+                                            "ja-jp/workshop/basic/the-right-way-of-markdown"
                                         ]
                                     },
                                     {
@@ -1693,7 +1722,7 @@
                                             "ja-jp/learn-more/extended-reading/what-is-llmops",
                                             "ja-jp/learn-more/extended-reading/what-is-array-variable",
                                             {
-                                                "group": "检索增强生成（RAG）",
+                                                "group": "検索拡張生成（RAG）",
                                                 "pages": [
                                                     "ja-jp/learn-more/extended-reading/retrieval-augment/README",
                                                     "ja-jp/learn-more/extended-reading/retrieval-augment/hybrid-search",
@@ -1701,11 +1730,12 @@
                                                     "ja-jp/learn-more/extended-reading/retrieval-augment/retrieval"
                                                 ]
                                             },
-                                            "ja-jp/learn-more/extended-reading/how-to-use-json-schema-in-dify"
+                                            "ja-jp/learn-more/extended-reading/how-to-use-json-schema-in-dify",
+                                            "ja-jp/learn-more/extended-reading/dify-docs-mcp"
                                         ]
                                     },
                                     {
-                                        "group": "常见问题",
+                                        "group": "よくある質問",
                                         "pages": [
                                             "ja-jp/learn-more/faq/install-faq",
                                             "ja-jp/learn-more/faq/llms-use-faq",
@@ -1867,14 +1897,26 @@
                     {
                         "tab": "APIアクセス",
                         "groups": [
-                            {"group": "ChatbotとAgent","openapi":"ja-jp/openapi_chat.json"},
-                            {"group": "チャットフロー","openapi": "ja-jp/openapi_chatflow.json"},
-                            {"group": "ワークフロー","openapi": "ja-jp/openapi_workflow.json"},
-                            {"group": "テキスト ジェネレーター","openapi": "ja-jp/openapi_completion.json"}
+                            {
+                                "group": "ChatbotとAgent",
+                                "openapi": "ja-jp/openapi_chat.json"
+                            },
+                            {
+                                "group": "チャットフロー",
+                                "openapi": "ja-jp/openapi_chatflow.json"
+                            },
+                            {
+                                "group": "ワークフロー",
+                                "openapi": "ja-jp/openapi_workflow.json"
+                            },
+                            {
+                                "group": "テキスト ジェネレーター",
+                                "openapi": "ja-jp/openapi_completion.json"
+                            }
                         ]
                     },
                     {
-                        "tab": "用語ベース",
+                        "tab": "リソース",
                         "pages": [
                             "ja-jp/resources/termbase",
                             "ja-jp/resources/about-dify/dify-brand-guidelines",
@@ -2348,18 +2390,6 @@
             "destination": "/en/guides/workflow/debug-and-preview/step-run"
         },
         {
-            "source": "/guides/workflow/debug-and-preview/log",
-            "destination": "/en/guides/workflow/debug-and-preview/log"
-        },
-        {
-            "source": "/guides/workflow/debug-and-preview/checklist",
-            "destination": "/en/guides/workflow/debug-and-preview/checklist"
-        },
-        {
-            "source": "/guides/workflow/debug-and-preview/history",
-            "destination": "/en/guides/workflow/debug-and-preview/history"
-        },
-        {
             "source": "/guides/workflow/publish",
             "destination": "/en/guides/workflow/publish"
         },
@@ -2562,6 +2592,14 @@
         {
             "source": "/guides/monitoring/integrate-external-ops-tools",
             "destination": "/en/guides/monitoring/integrate-external-ops-tools/readme"
+        },
+        {
+            "source": "/guides/monitoring/integrate-external-ops-tools/integrate-arize",
+            "destination": "/en/guides/monitoring/integrate-external-ops-tools/integrate-arize"
+        },
+        {
+            "source": "/guides/monitoring/integrate-external-ops-tools/integrate-phoenix",
+            "destination": "/en/guides/monitoring/integrate-external-ops-tools/integrate-phoenix"
         },
         {
             "source": "/guides/monitoring/integrate-external-ops-tools/integrate-langsmith",
@@ -3029,7 +3067,7 @@
     "footer": {
         "socials": {
             "x": "https://x.com/dify_ai",
-            "github": "https://github.com/langgenius/dify-docs-mintlify",
+            "github": "https://github.com/langgenius/dify-docs",
             "linkedin": "https://www.linkedin.com/company/langgenius"
         }
     }
